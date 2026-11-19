@@ -659,3 +659,10 @@ facts only. Never edit old entries — correct with a new one.
   Hunchback = one scene (city from above), Dickens = his own role in one line. Why: the swap (only 10K) had a want + a clock; the person-led video needs both (MEMORY §7 new entry).
   Makeover returns as HIS wish list with safeguards (BRIEFING §12.4) — corrects my own Oct "avoid makeover" note. Casting by Sun 15 Nov; calendar and packaging in BRIEFING §12.6/§12.7.
 - Open: STATE Q14 (outreach drafts OK? night without a bed? budget + Berlin cut? ex-colleague lead).
+
+## 2026-11-19 (y) — new direction: more of him, humor, entertainment format
+- He (voice): wants to bring himself in more, "ich selbst sein"; what is missing is viewers watching because of him; he has a lot of humor and likes jokes, also on hard topics — the lightness makes it an
+  entertainment format, not only a heavy documentary. He asked where to write it so he never forgets it.
+- Written to: MEMORY §1 (his words + read + four guardrails, mine, his call: no joke on the invisible/a place/a group · his kind of funny · lightness carries the heavy beat · "more of him" ≠ solo monologues —
+  his own numbers §11), pointer in MEMORY §4, STATE top "DIRECTION", BRIEFING §13 (Zürich shoot note). Committed and pushed.
+- Open: his OK/edits on the guardrails; first test = the Lucy lights night (19 Nov) / the next cut. STATE Q14 (hero, night without a bed, budget, Berlin cut) still open — asked again.

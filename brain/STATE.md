@@ -1,8 +1,10 @@
-# STATE — as of 2026-11-08 (rev 9)
+# STATE — as of 2026-11-19 (rev 10)
 
 **WHERE HE IS (29 Oct):** working in Zürich EVERY DAY now (new job onboarding; Lausanne hotel 2 days);
 has the new camera; shoots evenings/weekends. First Zürich video in preproduction →
 `projects/zurich-poorest-man/BRIEFING.md`. Berlin (arm→reich) stays a Berlin shoot.
+
+**DIRECTION (19 Nov, his words — read before any script, cut brief or caption):** "Ich möchte zukünftig mich selbst mehr einbringen. Ich selbst sein!" — more of HIM: his humor, jokes also on hard topics, lightness → an entertainment format, not only a heavy documentary. Full note + four guardrails: `MEMORY.md` §1 (dated 2026-11-19), pointer in §4. Ask at every lock: where is he in this, where is the laugh?
 
 Sources: handoff package — master doc dated 29 June 2026, Berlin preproduction doc
 dated 16 Aug 2026, the published Görli video (23 Aug), and the Istanbul script + shorts

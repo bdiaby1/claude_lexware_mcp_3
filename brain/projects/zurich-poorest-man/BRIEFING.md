@@ -328,3 +328,12 @@ Casting bis So 15.11. · Anfragen Mo 9.–Sa 14.11. · Shorts aus der Lichter-Na
 ### 12.9 QUELLEN (8 Nov)
 nume.ch/?p=12491 (Lucy-Termin, Patenschaft) · srf.ch (Lucy: Kosten, Patenschaft, Kinderspital) · ewz.ch (23'100 LED/11'550 Kristalle) · bahnhofstrasse-zuerich.ch/en/friendsoflucy ·
 zvv.ch (Lucy, Datum "folgt") · nume.ch (Bellevue Noël) · zuerich.com (Surprise-Stadtführungen; Polarzauber) · swissinfo (Pfuusbus 46 Betten, Lucy 2010).
+
+
+---
+## 13. 19 NOV — SEIN ANTEIL: HUMOR / ER SELBST (Richtung, MEMORY §1 vom 19.11.)
+Sein Satz: "Ich möchte zukünftig mich selbst mehr einbringen. Ich selbst sein! … ich bin eigentlich eine Person mit viel Humor … auch bei harten Themen diese Leichtigkeit reinzubringen …
+ein Entertainment-Format und nicht nur ein schwerverdauliches Dokumentationsformat."
+Für den Zürich-Dreh: die Kamera läuft auch ZWISCHEN den Szenen (Wege, Warten, Auto, Kaffee) — dort passiert seine Komik und die des Helden; seine Reaktionen auf Preise, Lichter und Situation mitnehmen;
+der Held darf selbst der Lustige sein (der Humor kommt oft von ihm); Witze über sich, die Situation, die Preise, die Absurdität der reichen Welt — nie über den Helden, die Stadt oder eine Gruppe;
+die schweren Beats bleiben leise (§4). Keine generierten Witze: er freestylet, Claude markiert nur, wo das Lachen hingehört. Im Schnitt fragt jede Szene: wo ist ER, wo ist das Lachen?
