@@ -674,3 +674,14 @@ facts only. Never edit old entries — correct with a new one.
   Pfandsammler night after market closing, number "1 Glühwein = X bottles" (Pfand 8/15/25 ct, check on site) as the counterpart to Zürich's "1 cappuccino 5.40 = 1.5 Surprise magazines (3.70 each)" (BRIEFING §3a) →
   a two-cities Reel after Christmas; consent + fixed fee for the time, face only with a yes; if Zürich is not yet in the can, skip Berlin and go all-in on Zürich (fallback casting: Surprise vendors at the HB, Advent is their season).
 - Open: where Zürich stands (asked).
+
+## 2026-12-13 (aa) — ClickUp check: nothing shot in Zürich; plan reset
+- He (voice): go back to ClickUp, which video is being filmed; there are NO recordings in Zürich, nothing at all; "Autokay" already has 1,000 views.
+- ClickUp (read-only): 3 tasks in "filming" (all untouched since 5 Oct, no text): Berlin Bottle Collector (his), Zürich low-income families, Zürich "homeless man plans my best day"; nothing in editing/publishing;
+  new 6 Dec idea "Homeless on christmas" (his dictated text says "because Chris is rich and greedy" — probably "Zürich"; per MEMORY §4 the greedy Scrooge must be HIS own role, not the city) + "Skiing with homeless".
+  YouTube channel page: no long-form since the Istanbul film (1K views now). "Autokay" not found in ClickUp (search: Autokay/Auto/Kay/G-Klasse) nor on the channel → asked what it is.
+- My answer on 13 Dec ("Zürich first, Berlin a small add-on") rested on the premise that Zürich Part 1 might exist — wrong; corrected: Berlin tonight = YES, full (the Bottle Collector is the only "filming" video that can get footage tonight);
+  Zürich = casting this week (Surprise vendors at the HB, Advent is their season), hero-free shots on weekday evenings (Lucy at night, cappuccino receipt, Surprise magazine → Short "1 cappuccino 5.40 = 1.5 magazines"),
+  main shoot Christmas Eve + Christmas Day (his own 6 Dec idea + the Cinderella spine: three wishes, midnight), release Sun 3 Jan (Lucy until 4 Jan); the 24 Dec release is cancelled.
+- Candid note given: no long-form since September — a "bomb" needs volume (MEMORY §11), so Shorts before Christmas.
+- Open: what is "Autokay"; may Claude set the ClickUp cards to the real status (Zürich back to idea, Berlin stays filming) and add a "Heiligabend Zürich" card — asked.
