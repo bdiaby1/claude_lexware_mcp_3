@@ -715,3 +715,8 @@ facts only. Never edit old entries — correct with a new one.
 - He (voice): season is on; where can we ski cheapest and spend a weekend; hero from Zürich or Konstanz (he is between the two); 50 EUR/CHF + the weekend paid, take the numbers; big-resort prices (100/day, 200 for two, hotel 150–200) too much — a small beginner area is fine; France/Basel cheaper?
 - Researched prices (web): Bödele €48.10, Laterns €46, Sattel-Hochstuckli CHF 35, Vosges €23–40, Feldberg +20 % (adult price unconfirmed); snow/opening NOT checked. Recommended Vorarlberg from Konstanz, 1 night, budget ≈ €450–700 for two (estimates except lift), hero rules. Written to projects/skiing-with-homeless/PLAN.md + STATE.
 - Open: date, hero, snow check, lesson/rental booking.
+
+## 2026-12-13 (ag) — Bödele chosen; the whole route planned
+- He: Bödele it is; wants a hotel ON the mountain with sauna and view, 1 night, two single beds if possible; Thu→Fri this week; train instead of the friend's car; Decathlon in Konstanz for socks/beanie/gloves; no ski instructor; dramaturgy sketch (fun → sad turn → friends); start approaching people Monday in Zürich and Konstanz.
+- Researched via web-fetch agents (official pages): lift prices incl. half-day, natural-snow area (season status unknown), only rental shop Mountain Base (no prices), Golm price baseline, free ski bus, Hotel Marvia (sauna with panorama included; only double beds / Suite with sofa bed; NO prices; strict 70/90 % cancellation), Alpenhotel Bödele (on the pass, no sauna), Decathlon Konstanz address. Konstanz homeless places only from a handbook mention.
+- Written: PLAN.md update (facts, budget, e-mail drafts, approach line, rules). Open: snow line call on Wednesday, hero, the two e-mails, train timetable Konstanz–Dornbirn.
