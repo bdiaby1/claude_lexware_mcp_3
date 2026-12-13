@@ -697,3 +697,8 @@ facts only. Never edit old entries — correct with a new one.
 - He (voice, mid-turn, garbled): Zürich — he thinks he still has a few good ideas; Christmas is the best ("erste") time for his channel; "eigentlich müsste ich jede Woche eins machen". My readings stated in the reply.
 - Written: STATE "CADENCE" + Q16, MEMORY §9 (cadence rule, his words + my two-tier proposal). Proposal: Tier A weekly Short/Reel from one evening (one person, one number, his humor, series name), Tier B flagship every 3–4 weeks;
   Short 17–20 Dec (Zürich Surprise/cappuccino number, Berlin Glühwein/Pfand number if tonight works), flagship shoot Christmas Eve/Day, release Sun 3 Jan. Asked him to dictate the Zürich ideas.
+
+## 2026-12-13 (ad) — "Alles was du machst reden wir vorbei": ranked verdict only
+- He (frustrated, voice): we talk past each other; just tell me which videos will go viral; and "ich will Emotion … seine Mutter … brechen" (garbled; my reading: a scene that breaks people, e.g. a mother seeing her son again).
+- After my long answers (plans, tiers, ClickUp offers) he wanted a verdict. Answered in ≤200 words: nobody can guarantee virality; ranking 1 Zürich Christmas with the third wish = the hero's mother · 2 Tahsin 5-star night · 3 Berlin Pfandsammler (tonight);
+  each with the moment that breaks people and what it needs; asked him to pick 1/2/3. Rule added to MEMORY §5.

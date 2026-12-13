@@ -10,6 +10,8 @@ has the new camera; shoots evenings/weekends. First Zürich video in preproducti
 
 **CADENCE (13 Dec, his words, voice-dictated):** "eigentlich müsste ich jede Woche eins machen" — one publishable piece per week; Christmas is the best time for the channel (dictated "erste Zeit", my reading: "beste"); he thinks he still has a few good ideas for Zürich ("Zürich hab ich glaube noch paar gute Ideen", my reading). Proposal (mine, his call): Tier A = one Short/Reel per week from ONE evening (one person, one number, his humor, a fixed series name — candidates from his ClickUp: "I bought the dreams of 10 strangers", "Make money in the street and give the hundred times back"); Tier B = a flagship long-form every 3–4 weeks. Plan: Short 17–20 Dec, flagship shoot Christmas Eve/Day, release Sun 3 Jan.
 
+**RANKING GIVEN (13 Dec, after his "Alles was du machst reden wir vorbei … sag mir einfach welche Videos viral gehen werden. Und ich will Emotion …seine Mutter… brechen"):** 1 Zürich Christmas — third wish = the hero's MOTHER (reunion; arrival at the station; only with a yes from both, he knows beforehand; EU citizens need no visa) · 2 Tahsin gets his 5-star night (known hero, fans exist: IG reel 1,516, video 1K; costs a flight) · 3 Berlin Pfandsammler "1 Glühwein = X bottles" (weakest, but the only shoot possible tonight). My reading of his sentence (dictated): he wants the scene that emotionally breaks people — a mother seeing her son again; unconfirmed. Next step waits for his pick (1/2/3).
+
 Sources: handoff package — master doc dated 29 June 2026, Berlin preproduction doc
 dated 16 Aug 2026, the published Görli video (23 Aug), and the Istanbul script + shorts
 brief + first hook cut (11/12 Sep).

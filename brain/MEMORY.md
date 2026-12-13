@@ -76,6 +76,7 @@ His own key sentence: **"The strongest videos play around other people."** No ot
 - Iterative script work happens in chat; he manually pastes finals into Google Docs. Editor Michael gets English briefs.
 - [added 2026-10-30] **VOICE-DICTATED MESSAGES: test sound-alikes before taking a word literally.** His "bc its not turkey like all other pics" made no sense as the country (the Tahsin photo IS Istanbul, the tops are Berlin) — "4K" fits (it is the only non-4K image). State the reading in the reply, let him correct it; do not build an argument on the literal word.
 - [added 2026-12-13] **"Autokay" was "Türkei"** (dictated) — I searched ClickUp and the channel for a video called Autokay before asking. Sound-alike test also covers country names and brand-like words ("turkey" was "4K" on 30 Oct, "Autokay" was "Türkei" on 13 Dec): if a word matches nothing in the brain/ClickUp after ONE search, say the reading and ask — don't keep searching.
+- [added 2026-12-13, his correction] **"Alles was du machst reden wir vorbei."** After my plans, tiers, ClickUp offers and questions he asked a plain question: "sag mir einfach welche Videos viral gehen werden". Rule: when he asks for a verdict, give the RANKED ANSWER FIRST in ≤200 words — three items, each: what it is, the moment that breaks people (he wants emotion: "ich will Emotion … brechen", dictated, my reading unconfirmed), what it needs — no tables, no process, no side offers; one honest line that nobody can guarantee virality; details only on request.
 
 ## 6. FACT-CHECK & RISK RULES
 
