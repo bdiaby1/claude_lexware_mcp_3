@@ -725,3 +725,9 @@ facts only. Never edit old entries — correct with a new one.
 - He: Bödele makes no sense (obviously not open), pity because it is near Konstanz and cheap; is there an equivalent that is open?
 - Checked live official pages (web-fetch agents, 13.12.2026): open = Golm, Flumserberg, Hoch-Ybrig, Feldberg (beginner lift only); closed = Atzmännig, Sattel-Hochstuckli; unknown = Pizol, Laterns. Forecast for 16/17 Dec is mild (proxy: Oberstdorf 0–7 °C, no snow), frost/snow only from ~22–24 Dec.
 - Advice: nothing as cheap AND near is open; options Golm now (safe, farther/dearer, rental price known) or Bödele after the cold front (28–30 Dec, decide 27 Dec); casting continues in both cases. Written to PLAN.md.
+
+## 2026-12-13 (ai) — he sent four ski candidates without text → Grasgehren is the open "Bödele twin"
+- Message = Feldberg operator address + 3 Maps pins, no words. Resolved the pins with `curl -L` → Grasgehren / Oberjoch / Schlick 2000 (MEMORY §14). Read it as "check these against my criteria".
+- Four web-fetch agents on official pages (13.12.): Grasgehren OPEN (plan page 17:00: 50 cm, 3 lifts running, €44 day, Kleinlift €19.50, daily from Fri 18 Dec); Oberjoch closed (start 18 Dec, 10 cm, €55); Schlick 2000 open, far (€52.30 → €61.50); Feldberg baby lift only. Follow-up on Grasgehren lodging: hut without sauna on the mountain (portal: from €59), sauna hotels in the village (prices not found).
+- Verdict to him: Grasgehren Fri 18 → Sat 19 Dec; open question: hut vs sauna hotel. PLAN.md + STATE updated.
+
