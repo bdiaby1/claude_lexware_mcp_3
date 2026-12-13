@@ -1,0 +1,20 @@
+# HOMELESS ON CHRISTMAS — project 2 of 2 "here" (CH/Konstanz) — started 13 Dec 2026
+
+**Source = HIS card** `17tnw2bq5ky` (6 Dec, verbatim in `projects/clickup-ideas/IDEAS_RAW.md`): Christmas Day on the cold streets, ask homeless people "what did you get for Christmas?", invite him to the friend's house for dinner, "give him something smart", Dickens/Scrooge frame (rich Zürich, the heart opens); he wrote "I'm not sure if my friend is okay with that" / alternative: an exclusive Christmas dinner.
+
+**13 Dec, late (his message, voice-dictated, my reading):** (1) He found the Caritas Christmas celebration (pasted a Google AI-Mode answer). (2) Idea: pick someone up, eat/have coffee first, make him "schick" (smart clothes; "Dickem x" = unreadable, probably a café chain), then go together. "Relativ einfach umzusetzen." (3) If the friend does not want a guest, he does not spend Christmas with the friend ("auf mich gucken, dass ich die Videos hinbekomme"). (4) He was surprised I had not raised this card (true: it was in my list, NOT in the ranking v2 — my error; it is the only idea with a fixed date) and "die Chide" = Schi-Idee (my reading) is the better one; his plan: **Ski + Christmas Eve = the next two projects while he is in CH/Konstanz; Berlin (Hood vs Richest Street) when he is in Berlin.**
+
+## VERIFIED (13 Dec) — the AI-Mode claim is real
+Official list "Offene Türen 2026/2027" of the Stadt Zürich Sozialdepartement (PDF https://caritas-regio.ch/media/zhDownloads/Weihnachtsliste_Stadt-Zuerich_2026.pdf, also stadt-zuerich.ch/wegweiser; "Kurzfristige Änderungen auf den Web-Seiten der Anbieter"):
+- **Caritas-Weihnacht 2026 — Weihnachts-Feier im Zürcher Volkshaus: 24 Dec (Thu), 18 Uhr, "essen, feiern, zusammensitzen (Besucher-Zahl beschränkt)"; infos caritas-zuerich.ch/weihnachtsfeier or +41 44 366 68 68.** Price/registration/filming: NOT stated (the AI text said free + no registration — unverified; capacity IS limited). Caritas pages: reception closed from 24 Dec 11:30; Caritas-Märkte open 24 Dec until 16:00 (Zürich Secondhand 10–16).
+- **Gassen-Weihnacht im Zeughaushof (Kasernenareal), 24 Dec 10–16 Uhr** (Sunestube/Gassencafé, Sozialwerk Pfarrer Sieber; Gassencafé itself closed on 24 Dec; open 25–26 Dec 10–15).
+- Heilsarmee Zürich Zentral (Ankerstrasse 31): 24 Dec 18 Uhr offene Weihnachts-Feier mit Essen (Anmeldung erforderlich); 25 Dec 8 Uhr Christmette mit Frühstück. Kulturhaus Helferei (Kirchgasse 13): 24 Dec 18 Uhr "Offene Nacht" (Wurst, Brot, Kartoffelsalat, Basteln; nur mit Anmeldung). Treffpunkt Nordliecht (Wehntalerstr. 400): 24/25/26 Dec 13–21:30, Essen 18:15 (Anmeldung per Tel/E-Mail). Bahnhofkirche (HB, 1. UG): 24 Dec 15–21 Uhr Weihnachts-Programm, Suppe, Andacht. Café Yucca (Solidara, Häringstr. 20): 24 Dec closed, 25 Dec festliches Weihnachts-Essen, open 25/26/27 Dec 15:15–22.
+- Pfuusbus Albisgüetli (Notschlafstelle, Erwachsene, Aufenthaltsbewilligung nötig): daily 19–9 Uhr until 15 Apr, 24 Dec from 17 Uhr; Iglu (ohne Aufenthaltsstatus): daily 19–8 Uhr.
+
+## SKETCH for Thu 24 Dec (nothing booked, nothing sent)
+10:00–16:00 meet/pick up at the Gassen-Weihnacht (ask the Sieber leaders BEFORE filming there) or bring the person from the week's casting → Caritas Secondhand (open until 16:00) for something smart ("something smart" = his card; the "better off" rule) → coffee/small meal → 18:00 Volkshaus. Fallback 18:00 events: Heilsarmee Zentral, Helferei (both Anmeldung), Nordliecht (food 18:15).
+**Calls to make Mon 14 Dec (Caritas +41 44 366 68 68):** 2 places (him + guest)? cost? may a guest film (only him + yourself, other guests not recognisable)? If no filming inside: film the arrival, the café, the walk home; inside = audio memory afterwards.
+## RULES (from the brain)
+Consent (he can stop any time), fixed fee not a share, no alcohol, vulnerable bystanders unrecognisable, no "charity porn" optics — his voice, his words, nothing generated. Same hero for ski (Thu 17) + Christmas Eve = one two-part story (his ask: one video per week, same day).
+## OPEN
+Same person for both or two? · Caritas call result · his Dickem-x café · Part 1 (ski) cut by when?

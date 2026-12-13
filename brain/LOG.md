@@ -731,3 +731,8 @@ facts only. Never edit old entries — correct with a new one.
 - Four web-fetch agents on official pages (13.12.): Grasgehren OPEN (plan page 17:00: 50 cm, 3 lifts running, €44 day, Kleinlift €19.50, daily from Fri 18 Dec); Oberjoch closed (start 18 Dec, 10 cm, €55); Schlick 2000 open, far (€52.30 → €61.50); Feldberg baby lift only. Follow-up on Grasgehren lodging: hut without sauna on the mountain (portal: from €59), sauna hotels in the village (prices not found).
 - Verdict to him: Grasgehren Fri 18 → Sat 19 Dec; open question: hut vs sauna hotel. PLAN.md + STATE updated.
 
+## 2026-12-13 (aj) — Caritas Christmas Eve idea + "ski on Thursday, no hotel"
+- He: found the Caritas Weihnachtsfest; idea = pick someone up, coffee/food/smart clothes, go together; friend-host issue → he looks after the videos first; surprised I had not raised "Homeless on christmas" (my error: card was in the list, not in ranking v2); ski + Christmas = the next two projects here, Berlin later; hotel dropped, wants a tiny piste on Thursday.
+- Verified the pasted AI-Mode claim in the official Stadt-Zürich list "Offene Türen 2026/27" (PDF via Caritas): real event, 24 Dec 18:00 Volkshaus, limited capacity. Hoch-Ybrig official pages: open daily from Mon 14 Dec (3S-Bahn, 2 chairlifts, Kinderland, Förderband), CHF 62/50, Thursday unconfirmed.
+- Wrote `projects/homeless-christmas/PLAN.md`, PLAN.md (ski) update, STATE; MEMORY §5/§6 rules added.
+
