@@ -710,3 +710,8 @@ facts only. Never edit old entries — correct with a new one.
 - Findings: (1) the emotion he meant is in his 6 Dec card "Skiing with homeless" (his mother, "how much do we have to pay?"); (2) his concrete Berlin plan is the final script "Hood vs Richest Street" (Kotti bottle collector, cabrio, Grunewald; cry moment = the drive); (3) his own rule "One video. Same day. Every week. No exceptions." and the
   "better off than before" learning; (4) my Tier A/B cadence proposal contradicted his rule → withdrawn; my ranking (mother reunion / Tahsin 5-star / Glühwein) withdrawn.
 - Written: projects/clickup-ideas/IDEAS_RAW.md, projects/berlin-rich-vs-poor/hood_vs_richest_FINAL_2026-09-30.md, projects/channel-strategy/drive_docs_2026-12-13.md, MEMORY §1/§5/§14, STATE (RANKING v2, Q15, CADENCE correction).
+
+## 2026-12-13 (af) — he picked Skiing: cheapest ski weekend
+- He (voice): season is on; where can we ski cheapest and spend a weekend; hero from Zürich or Konstanz (he is between the two); 50 EUR/CHF + the weekend paid, take the numbers; big-resort prices (100/day, 200 for two, hotel 150–200) too much — a small beginner area is fine; France/Basel cheaper?
+- Researched prices (web): Bödele €48.10, Laterns €46, Sattel-Hochstuckli CHF 35, Vosges €23–40, Feldberg +20 % (adult price unconfirmed); snow/opening NOT checked. Recommended Vorarlberg from Konstanz, 1 night, budget ≈ €450–700 for two (estimates except lift), hero rules. Written to projects/skiing-with-homeless/PLAN.md + STATE.
+- Open: date, hero, snow check, lesson/rental booking.
