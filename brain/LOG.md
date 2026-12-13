@@ -702,3 +702,11 @@ facts only. Never edit old entries — correct with a new one.
 - He (frustrated, voice): we talk past each other; just tell me which videos will go viral; and "ich will Emotion … seine Mutter … brechen" (garbled; my reading: a scene that breaks people, e.g. a mother seeing her son again).
 - After my long answers (plans, tiers, ClickUp offers) he wanted a verdict. Answered in ≤200 words: nobody can guarantee virality; ranking 1 Zürich Christmas with the third wish = the hero's mother · 2 Tahsin 5-star night · 3 Berlin Pfandsammler (tonight);
   each with the moment that breaks people and what it needs; asked him to pick 1/2/3. Rule added to MEMORY §5.
+
+## 2026-12-13 (ae) — "Hast du überhaupt ClickUp geguckt? … Dateien, Sitzungen, Kontext?" — the real read
+- He: did you even look at ClickUp / my files and sessions / the whole context; you come with Glühwein "bla bla" ideas. He was right: I had seen only ClickUp titles and had not read Drive (earlier sessions could not).
+- Read now: ClickUp list (75 cards; the recent ones in full), ClickUp Knowledge-Hub pages (YT Strategie, Upload-YouTube-Playbook), Drive: Channel_Strategy_Benjamin_Diaby, YouTube-Scripts (strategy/learnings), YouTube-Script_HOOD-vs-RICHEST_final, the analytics sheet, the Drive file list
+  (raw DJI footage with transcripts). Session list: only "YOUTUBE GEHIRN" is about the channel; the others (Wohnung, Job-Bot, Hilton, Rational Male, Lexware, …) are private/unrelated and were NOT opened.
+- Findings: (1) the emotion he meant is in his 6 Dec card "Skiing with homeless" (his mother, "how much do we have to pay?"); (2) his concrete Berlin plan is the final script "Hood vs Richest Street" (Kotti bottle collector, cabrio, Grunewald; cry moment = the drive); (3) his own rule "One video. Same day. Every week. No exceptions." and the
+  "better off than before" learning; (4) my Tier A/B cadence proposal contradicted his rule → withdrawn; my ranking (mother reunion / Tahsin 5-star / Glühwein) withdrawn.
+- Written: projects/clickup-ideas/IDEAS_RAW.md, projects/berlin-rich-vs-poor/hood_vs_richest_FINAL_2026-09-30.md, projects/channel-strategy/drive_docs_2026-12-13.md, MEMORY §1/§5/§14, STATE (RANKING v2, Q15, CADENCE correction).
