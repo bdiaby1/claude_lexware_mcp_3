@@ -666,3 +666,11 @@ facts only. Never edit old entries — correct with a new one.
 - Written to: MEMORY §1 (his words + read + four guardrails, mine, his call: no joke on the invisible/a place/a group · his kind of funny · lightness carries the heavy beat · "more of him" ≠ solo monologues —
   his own numbers §11), pointer in MEMORY §4, STATE top "DIRECTION", BRIEFING §13 (Zürich shoot note). Committed and pushed.
 - Open: his OK/edits on the guardrails; first test = the Lucy lights night (19 Nov) / the next cut. STATE Q14 (hero, night without a bed, budget, Berlin cut) still open — asked again.
+
+
+## 2026-12-13 (z) — "Berlin tonight or Zürich next week?"
+- New container; the brain checkout was current (fe54a24, 19 Nov) but holds nothing about 19 Nov–13 Dec: Zürich status (lights night, hero, Part 1 on Sun 13 Dec, Part 2 on 24 Dec) is unknown → STATE "STATUS GAP".
+- His question (voice): what to film tonight in Berlin, or rather in Zürich next week. Recommendation: Zürich has priority (Christmas deadline 24 Dec; Lucy until 4 Jan, markets until ~23/24 Dec); Berlin tonight only as a ≤2 h add-on that only Berlin can give —
+  Pfandsammler night after market closing, number "1 Glühwein = X bottles" (Pfand 8/15/25 ct, check on site) as the counterpart to Zürich's "1 cappuccino 5.40 = 1.5 Surprise magazines (3.70 each)" (BRIEFING §3a) →
+  a two-cities Reel after Christmas; consent + fixed fee for the time, face only with a yes; if Zürich is not yet in the can, skip Berlin and go all-in on Zürich (fallback casting: Surprise vendors at the HB, Advent is their season).
+- Open: where Zürich stands (asked).
