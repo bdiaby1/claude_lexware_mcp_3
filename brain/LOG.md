@@ -692,3 +692,8 @@ facts only. Never edit old entries — correct with a new one.
   Tahsin as the fallback hero for the Christmas video (ClickUp "Tahsin 5 star holiday in Izmir") if Zürich has none by Thu 17 Dec.
 - Tonight: recommended the MINIMAL version — 17:30–20:30, two must-get scenes (one person who says yes + the Glühwein/Pfand number, with the mic), 1-minute mic check, stop rule (no yes after 45 min → plan B: a 60-second Short on the number),
   face only with a yes, 50 € for the time, someone knows his location. Asked for his plan in 3 sentences to build the shot list + questions in his words.
+
+## 2026-12-13 (ac) — "jede Woche eins": cadence, Christmas, Zürich ideas
+- He (voice, mid-turn, garbled): Zürich — he thinks he still has a few good ideas; Christmas is the best ("erste") time for his channel; "eigentlich müsste ich jede Woche eins machen". My readings stated in the reply.
+- Written: STATE "CADENCE" + Q16, MEMORY §9 (cadence rule, his words + my two-tier proposal). Proposal: Tier A weekly Short/Reel from one evening (one person, one number, his humor, series name), Tier B flagship every 3–4 weeks;
+  Short 17–20 Dec (Zürich Surprise/cappuccino number, Berlin Glühwein/Pfand number if tonight works), flagship shoot Christmas Eve/Day, release Sun 3 Jan. Asked him to dictate the Zürich ideas.
