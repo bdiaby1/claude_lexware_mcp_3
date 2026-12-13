@@ -720,3 +720,8 @@ facts only. Never edit old entries — correct with a new one.
 - He: Bödele it is; wants a hotel ON the mountain with sauna and view, 1 night, two single beds if possible; Thu→Fri this week; train instead of the friend's car; Decathlon in Konstanz for socks/beanie/gloves; no ski instructor; dramaturgy sketch (fun → sad turn → friends); start approaching people Monday in Zürich and Konstanz.
 - Researched via web-fetch agents (official pages): lift prices incl. half-day, natural-snow area (season status unknown), only rental shop Mountain Base (no prices), Golm price baseline, free ski bus, Hotel Marvia (sauna with panorama included; only double beds / Suite with sofa bed; NO prices; strict 70/90 % cancellation), Alpenhotel Bödele (on the pass, no sauna), Decathlon Konstanz address. Konstanz homeless places only from a handbook mention.
 - Written: PLAN.md update (facts, budget, e-mail drafts, approach line, rules). Open: snow line call on Wednesday, hero, the two e-mails, train timetable Konstanz–Dornbirn.
+
+## 2026-12-13 (ah) — "Bödele ist nicht offen — gibt es einen gleichen, der offen ist?"
+- He: Bödele makes no sense (obviously not open), pity because it is near Konstanz and cheap; is there an equivalent that is open?
+- Checked live official pages (web-fetch agents, 13.12.2026): open = Golm, Flumserberg, Hoch-Ybrig, Feldberg (beginner lift only); closed = Atzmännig, Sattel-Hochstuckli; unknown = Pizol, Laterns. Forecast for 16/17 Dec is mild (proxy: Oberstdorf 0–7 °C, no snow), frost/snow only from ~22–24 Dec.
+- Advice: nothing as cheap AND near is open; options Golm now (safe, farther/dearer, rental price known) or Bödele after the cold front (28–30 Dec, decide 27 Dec); casting continues in both cases. Written to PLAN.md.
