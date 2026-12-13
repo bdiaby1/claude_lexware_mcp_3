@@ -75,6 +75,7 @@ His own key sentence: **"The strongest videos play around other people."** No ot
 - Failure mode to avoid: flattening his raw material into generic AI-smooth lines. Keep his exact phrasing, build structure around HIS strongest real moments.
 - Iterative script work happens in chat; he manually pastes finals into Google Docs. Editor Michael gets English briefs.
 - [added 2026-10-30] **VOICE-DICTATED MESSAGES: test sound-alikes before taking a word literally.** His "bc its not turkey like all other pics" made no sense as the country (the Tahsin photo IS Istanbul, the tops are Berlin) — "4K" fits (it is the only non-4K image). State the reading in the reply, let him correct it; do not build an argument on the literal word.
+- [added 2026-12-13] **"Autokay" was "Türkei"** (dictated) — I searched ClickUp and the channel for a video called Autokay before asking. Sound-alike test also covers country names and brand-like words ("turkey" was "4K" on 30 Oct, "Autokay" was "Türkei" on 13 Dec): if a word matches nothing in the brain/ClickUp after ONE search, say the reading and ask — don't keep searching.
 
 ## 6. FACT-CHECK & RISK RULES
 

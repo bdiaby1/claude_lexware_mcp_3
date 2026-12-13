@@ -685,3 +685,10 @@ facts only. Never edit old entries — correct with a new one.
   main shoot Christmas Eve + Christmas Day (his own 6 Dec idea + the Cinderella spine: three wishes, midnight), release Sun 3 Jan (Lucy until 4 Jan); the 24 Dec release is cancelled.
 - Candid note given: no long-form since September — a "bomb" needs volume (MEMORY §11), so Shorts before Christmas.
 - Open: what is "Autokay"; may Claude set the ClickUp cards to the real status (Zürich back to idea, Berlin stays filming) and add a "Heiligabend Zürich" card — asked.
+
+## 2026-12-13 (ab) — "Autokay" = the Türkei video; Berlin tonight undecided
+- He: "Ich meinte das Türkei-Video" (so "Autokay" was dictation for the Türkei/Istanbul video: 1K views) and: Berlin — he has a concrete plan, it is 15:44, with a microphone it would work, but he is not sure.
+- Read: Istanbul video 891 (10 Oct) → ~1.0K now = second-best on the channel but almost flat for 9 weeks; Tahsin stays the strongest character (IG reel 1,516, video 1K). Suggested: Studio numbers (impressions/CTR) for a thumbnail test;
+  Tahsin as the fallback hero for the Christmas video (ClickUp "Tahsin 5 star holiday in Izmir") if Zürich has none by Thu 17 Dec.
+- Tonight: recommended the MINIMAL version — 17:30–20:30, two must-get scenes (one person who says yes + the Glühwein/Pfand number, with the mic), 1-minute mic check, stop rule (no yes after 45 min → plan B: a 60-second Short on the number),
+  face only with a yes, 50 € for the time, someone knows his location. Asked for his plan in 3 sentences to build the shot list + questions in his words.
