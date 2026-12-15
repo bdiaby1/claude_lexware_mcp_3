@@ -27,3 +27,16 @@ Same person for both or two? · Caritas call result · his Dickem-x café · Par
 **Date:** shoot **Sat 19 Dec** (Sun 20 backup) in Zürich → online **Wed 23 Dec**, before Christmas (seasonal videos run before the day, not after); the 24th evening stays with his friend. Shooting on the 23rd = online only after Christmas. NOT 23 Zürich + 24 Konstanz (two half videos). Caritas only as an ending option (if he wants to go on the 24th, Benjamin gets him a place). Check with Michael TODAY whether he can cut by 23 Dec.
 **Ski:** with zero budget (≈ CHF 300 for a Hoch-Ybrig day for two) proposed to move it to January. Open: his yes to Sat 19 · Michael's deadline · hero by Fri · ski decision.
 
+## v3 — 15 Dec: his changes + component analysis of ALL open ClickUp cards
+**His changes:** title "I ask a homeless man to plan the best day of my life with $100" + he gives him 50 more → simply time together; WHERE is the Christmas contrast (expensive street, "we are outside while the others celebrate")? Ending: ask "ever been skiing?" → next video. Ask about his Christmas places → "bro, Christmas is brutal" + the questions from his card that provoke extreme answers. Budget now ≈ CHF 150–190.
+**Components ranked (source card → where in the video):**
+1. Hand over control ($50/$100 card 86aj1mq19) → premise + every decision on the day.
+2. Down first while others celebrate (penthouse card 86aj1mpyc "you go down first"; 10K video) → evening: sit outside with him on Bahnhofstrasse under the lights, Saturday-before-Christmas crowds with bags passing.
+3. Richest street (Germany's richest street card 17tnw2b2rc5; Zürich low-income card 86akkwpr5) → Bahnhofstrasse; claim "one of the most expensive streets in the world" (C&W rank ~7 still to verify).
+4. Prices read by him (his 29 Oct module) → supermarket + one luxury shop window (Globus/Sprüngli).
+5. Extreme-answer questions (Christmas card 17tnw2bq5ky: what did you get for Christmas / how is your Christmas / what do you think of the people celebrating while you are here) → while sitting outside.
+6. Something smart (Christmas card, tailor 86ajb8p1g, Champs-Élysées 86akq2ev6) → the extra 50.
+7. Cry question + his own story (ski card: "how did you end up on the street?", his mother "how much do we have to pay?") → late, after the food.
+8. Series hook (Tahsin card: series of characters) → last line: "ever been skiing?" → next video.
+Parked: bank card for 24 h (no budget), Lamborghini/5-star/Adlon (budget; 5-star dinner = 161 views).
+

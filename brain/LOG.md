@@ -741,3 +741,6 @@ facts only. Never edit old entries — correct with a new one.
 - Checked first: git (no other session's commits), ClickUp (no new cards; ski card text updated by him 13 Dec), channel map (10K = role reversal; favela Christmas 238; 5-star dinner 161).
 - Recommended his own card 86aj1mq19 as the Christmas video ("he plans my Christmas with 50 CHF, I live it exactly"; supermarket = beat 2; CHF 100), shoot Sat 19 Dec, online Wed 23 Dec, 24th free, Caritas only as ending, ski → January. PLAN v2, STATE, MEMORY §1/§2/§8 updated.
 
+## 2026-12-15 (al) — $100 title, Christmas contrast, ClickUp component ranking
+- He: $100 + 50 extra, wants the contrast (expensive street, outside while others celebrate), the ski question as ending, extreme-answer questions. Ranked 8 components from all open cards into beats (PLAN v3).
+
