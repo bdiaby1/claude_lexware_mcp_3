@@ -744,3 +744,6 @@ facts only. Never edit old entries — correct with a new one.
 ## 2026-12-15 (al) — $100 title, Christmas contrast, ClickUp component ranking
 - He: $100 + 50 extra, wants the contrast (expensive street, outside while others celebrate), the ski question as ending, extreme-answer questions. Ranked 8 components from all open cards into beats (PLAN v3).
 
+
+## 2026-12-15 (am) — GO
+- He: "soll ich einfach machen?" → yes. Shoot = THIS Sat 19 Dec (Sun 20 backup). No script with lines (his rule): Claude writes a Drehplan (beats, shots, his question list from the cards) by Thu 17 Dec. Casting Wed–Fri evenings. Michael cut deadline 23 Dec still to confirm.
