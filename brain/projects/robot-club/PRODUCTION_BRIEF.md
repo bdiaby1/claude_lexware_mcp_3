@@ -94,7 +94,25 @@ Other money in the room: Anthropic (valued at hundreds of billions), Tesla, Inte
 
 ---
 
-## 5. THE QUESTIONS (extreme list — Benjamin filters, he says them in his own words)
+## 5a. SELECTED QUESTIONS (Benjamin's pick, 16 Dec night)
+
+1. "When will robots be advanced enough to be homeless?"
+2. "Your robot can walk, see and grab. Can it beg? I need to know if my job is safe."
+3. "If I put on a metal suit, would you fund me?"
+4. "What's your burn rate? Mine is 12 francs a day. Which of us is more capital-efficient?"
+5. "10% of the money in this room could end homelessness in Switzerland. Is that a bad investment? What's the return on a human?" (VERIFY the 10 %)
+6. "Thousands of people walk past me every day without seeing me. Is your computer vision better than human vision?" / "Can you train a robot to look away from a homeless man as well as a human does, or is that still unsolved?"
+7. "Half of humanity owns 2% of the wealth. Does AI make that 1%, and is that slide in your pitch deck?" (VERIFY the 2 %)
+
+**Closing sentence (Benjamin: "rather a closing sentence"):** "What was harder today: getting your robot to open a door, or getting this door opened for a homeless man?"
+
+Benjamin's own, kept: "How is AI going to replace homeless people?" · "How is AI going to replace the jobs of homeless people?" · "How do homeless people use AI?" · "50% of humans own only 2% of wealth. How do you see AI centralizing wealth in the future? Does the ownership of models and data support this trend?"
+
+**Training scene (Benjamin's idea):** around 10:00, at the barbershop while he gets ready, Benjamin shows him the questions and trains them with him. The viewer sees that we prepare: "we are not going there just for fun, we want to ask a question." Benjamin corrects him ("no, say it a bit more like this"), gesture and delivery. Music over it; the full question is never audible, so the open loop stays closed.
+
+**Friday timing (advice):** nothing important happens before the 14:45 break; interviews + thumbnail photo are in the 16:30 expo. Arriving 13:30–14:30 is fine, so 12:30 is not a hard deadline. Cast Thursday evening on camera (small advance, fixed meeting point Friday 8:30), search fresh from 7:00 on Friday only as backup; cut-off 10:30.
+
+## 5b. THE QUESTIONS (extreme list — Benjamin filters, he says them in his own words)
 
 Benjamin's own:
 - "Do you think all this money should also be spent on the homeless? The funding for these robots — should the city of Zürich give it to the homeless instead?"
