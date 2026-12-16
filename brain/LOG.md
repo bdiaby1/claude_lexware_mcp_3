@@ -750,3 +750,6 @@ facts only. Never edit old entries — correct with a new one.
 
 ## 2026-12-16 (an) — robot-club idea
 - He: invited to a tech fair (Friday); idea = smuggle a homeless man into a "billionaire robot club", makeover, he interviews a rich speaker. Verdict: film it, with 4 fixes (legit entry, verified "billionaire", his own questions, consent/organiser). Christmas video Saturday only with a 2nd hero. projects/robot-club/IDEA.md, MEMORY §2 Joko & Klaas.
+
+## 2026-12-16 (ao) — robot club entry plan
+- Luma media acceptance, only himself booked. Advised: no fake 2nd booking; email host for a crew pass, real cameraman role, ID, Plan B/C. Email draft given.
