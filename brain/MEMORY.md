@@ -48,6 +48,8 @@ His own key sentence: **"The strongest videos play around other people."** No ot
 
 - [added 2026-12-15] **EVIDENCE BEFORE A CONCEPT: his only breakout is role reversal.** "I Slept on the Streets for 24 Hours (Then Brought Him Home)" = 10K; giving/visiting formats stayed small ("CEO Takes Homeless to 5-Star Dinner" 161, "I Spent Christmas in Brazil's Largest Favela" 238). When he asks for "cheap but viral", pick a premise where HE goes down / hands over control, with a small fixed number as the hook (his card: "a homeless man plans the best day of my life with $50").
 
+- [added 2026-12-16, his note "kannst du dir ruhig notieren"] **REFERENCE: Joko & Klaas** — the "ich schmuggle mich in ein Event, wo ich nicht rein darf" mission format: excitement, tension arc (do we get in?), cheap. His robot-club idea is built on it (`projects/robot-club/IDEA.md`).
+
 ## 3. POOL THEORY (discovery thesis)
 
 - Videos succeed by entering existing YouTube suggestion clusters (rich vs poor, life swap, helping homeless, SEA travel, cost-of-living contrast) — not by content type alone.
