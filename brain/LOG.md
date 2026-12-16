@@ -758,3 +758,7 @@ facts only. Never edit old entries — correct with a new one.
 
 ## 2026-12-16 (aq) — pushback on softened title; packaging v1
 - He wants the hard version; verified Thomas Wolf ≈ $1.8bn (he was right). GO regardless of Stefan. Titles/thumbs/10 extreme questions given; MEMORY §5 rule added.
+
+## 2026-12-16 (ar) — robot club: packaging locked, brief + ClickUp created
+- He chose title "I Snuck a Homeless Man Into a Billionaire Robot Party" + thumbnail A (nose to nose with humanoid, $100,000 / $0). His additions: glasses last ("now you look very smart, very sharp"), VO contrast lines (poor with ~CHF 2,900 — dictated, verify), street pickup must be on video, afterparty fun, Joko&Klaas-style brainstorm.
+- Created Google Doc "PRODUCTION BRIEF (RAW)" id 1UJgi50dlFx8nwNlnpvFmZQpx0vmpfoTtY2jpAOjKy8U (source: projects/robot-club/PRODUCTION_BRIEF.md) and ClickUp task 17tnw2bugap (status a idea, due 18 Dec).
