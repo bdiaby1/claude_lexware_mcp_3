@@ -755,3 +755,6 @@ facts only. Never edit old entries — correct with a new one.
 - Luma media acceptance, only himself booked. Advised: no fake 2nd booking; email host for a crew pass, real cameraman role, ID, Plan B/C. Email draft given.
 
 ## 2026-12-16 (ap) — event = ERH Demo Day, Dübendorf, Fri 18 Dec; email draft to Stefan Rusinov given; "billionaire" dropped from the title unless verified.
+
+## 2026-12-16 (aq) — pushback on softened title; packaging v1
+- He wants the hard version; verified Thomas Wolf ≈ $1.8bn (he was right). GO regardless of Stefan. Titles/thumbs/10 extreme questions given; MEMORY §5 rule added.

@@ -88,6 +88,8 @@ His own key sentence: **"The strongest videos play around other people."** No ot
 
 - [added 2026-12-13] **A RANKING SHOWS EVERY RECENT IDEA CARD — parked ones with a reason, date-fixed ones first.** He caught that "Homeless on christmas" (his 6 Dec card, the only idea with a fixed date) was in my list but missing from my ranking, while I had spent a whole session on the ski idea. Own it in one line, then fold it in; never silently drop a card of his.
 
+- [added 2026-12-16, his correction] **PACKAGING: GIVE THE HARDEST VERSION FIRST — HE DIALS BACK, NOT ME.** "Wenn du meinen Titel aus Sicherheitsgründen kaputt machst, brauchen wir das Video gar nicht machen. Ich will die harte Version, nicht die weichgespülte." I had removed "billionaire" from his title without checking — he was right (Thomas Wolf ≈ $1.8bn). Rule: check the fact BEFORE touching his title; pointed exaggeration is fine for him; risks get ONE line, never a rewrite of the idea. Same for interview questions: deliver the extreme list, he filters.
+
 ## 6. FACT-CHECK & RISK RULES
 
 - Geopolitical/checkable claims require verification BEFORE scripting. Overstated precision = credibility + platform risk.
