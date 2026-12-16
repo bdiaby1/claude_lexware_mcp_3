@@ -753,3 +753,5 @@ facts only. Never edit old entries — correct with a new one.
 
 ## 2026-12-16 (ao) — robot club entry plan
 - Luma media acceptance, only himself booked. Advised: no fake 2nd booking; email host for a crew pass, real cameraman role, ID, Plan B/C. Email draft given.
+
+## 2026-12-16 (ap) — event = ERH Demo Day, Dübendorf, Fri 18 Dec; email draft to Stefan Rusinov given; "billionaire" dropped from the title unless verified.
