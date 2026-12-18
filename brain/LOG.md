@@ -764,3 +764,5 @@ facts only. Never edit old entries — correct with a new one.
 - Created Google Doc "PRODUCTION BRIEF (RAW)" id 1UJgi50dlFx8nwNlnpvFmZQpx0vmpfoTtY2jpAOjKy8U (source: projects/robot-club/PRODUCTION_BRIEF.md) and ClickUp task 17tnw2bugap (status a idea, due 18 Dec).
 
 ## 2026-12-16 (as) — he picked questions 1,2,6,11,13,16/17,18 + closing line (20); training-scene idea; timing advice (arrive 13:30–14:30, cast Thu evening). Brief updated (Google Doc v2).
+
+## 2026-12-18 (at) — he cancelled the robot-club hero production (energy; "Kanal aus Stärke, nicht aus Nötigkeit"); goes alone, B-roll + maybe LinkedIn interviews. Advice: one sales question for all + one provocative closer.

@@ -20,6 +20,8 @@ Content as of: 29 June 2026 (handoff package). In the brain since 21 Aug 2026 �
 
 - [added 2026-12-15] Lives in Zürich now (moved into his own flat mid-Dec 2026; works there Mon–Fri); Konstanz is the other base; Christmas Eve evening with a friend. Gear: new camera + 2 microphones. Budget: "kein Budget" (15 Dec) — concepts must work with ~CHF 100.
 
+- [added 2026-12-18, his words] **THE CHANNEL COMES FROM STRENGTH, NOT FROM NEED.** "Dieser Kanal entsteht aus Kraft … wenn es tief ist oder schwer, macht es keinen Sinn. Ich werde diesen Kanal für immer haben, aber er muss aus Stärke sein und nicht aus Nötigkeit." He stabilises first (new job, new flat in Zürich). In a low-energy phase: no resource-heavy productions with a cast hero; offer the light version (him + camera) and never push.
+
 ## 1b. THE BRAND LINE (crystallised 2026-10-05)
 
 The one-sentence line the brand now stands on (earned across this session — the bio change, the Rocinha video, the warmth pivot):
